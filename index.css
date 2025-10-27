@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; font-family: Inter, Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial; }
+body { background: #000; color: #fff; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.container { min-height: 100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
+.card { background: rgba(255,255,255,0.02); padding:32px; border-radius:16px; max-width:760px; width:100%; box-shadow: 0 10px 30px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.04); }
+h1 { font-size:40px; margin:0 0 12px 0; text-align:center; }
+p.lead { color: #9aa1a8; text-align:center; margin:0 0 20px 0; font-size:16px; }
+form { display:flex; flex-direction:column; gap:12px; margin-top:12px; }
+input, textarea { padding:12px; border-radius:10px; background:#000; border:1px solid rgba(255,255,255,0.06); color:#fff; outline:none; }
+input::placeholder, textarea::placeholder { color: #6f767b; }
+button { padding:12px 18px; border-radius:12px; border:none; cursor:pointer; background:#fff; color:#000; font-weight:600; }
+footer { text-align:center; margin-top:18px; color:#6f767b; font-size:13px; }
+@media (max-width:600px){ h1{font-size:28px;} .card{padding:20px;} }
